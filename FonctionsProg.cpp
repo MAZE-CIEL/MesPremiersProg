@@ -165,11 +165,36 @@ void TailleVariables()
 }
 
 
-void JeuDevinette() 
+void JeuDevinette()
 {
+    srand((unsigned int)time(0));
 
+    int max = 0;
+    int nombreAdeviner = 0;
+    int proposition = -1;
+
+    cout << "\n--- jeu de devinettes ---" << endl;
+    cout << "Entrez la valeur Max a deviner : ";
+    cin >> max;
+
+    nombreAdeviner = rand() % (max + 1);
+    cout << "J'ai choisi un nombre entre 0 et " << max << " a vous de commencer" << endl;
+
+    do {
+        cout << "Entrez votre proposition : ";
+        cin >> proposition;
+
+        if (proposition < nombreAdeviner) {
+            cout << "Le nombre a deviner est plus grand !" << endl;
+        }
+        else if (proposition > nombreAdeviner) {
+            cout << "Le nombre a deviner est plus petit" << endl;
+        }
+        else {
+            cout << "Bravo vous avez trouve la reponse" << endl;
+        }
+    } while (proposition != nombreAdeviner);
 }
-
 
 void TriangleEtoiles() 
 {
