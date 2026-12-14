@@ -196,7 +196,20 @@ void JeuDevinette()
     } while (proposition != nombreAdeviner);
 }
 
-void TriangleEtoiles() 
+void TriangleEtoiles()
 {
+    int taille = 0;
 
+    cout << "\n--- Triangle d'etoiles ---" << endl;
+    cout << "taille du triangle : ";
+    cin >> taille;
+
+    
+    for (int ligne = 1; ligne <= taille; ligne++) {
+        
+        for (int etoile = 1; etoile <= ligne; etoile++) {
+            cout << "*";
+        }
+        cout << endl;
+    }
 }
