@@ -41,9 +41,69 @@ void AboTel()
 }
 
 
-void CalculCaisse() 
+void CalculCaisse()
 {
+    float ValPieces1C = 0.01f;
+    float ValPieces2C = 0.02f;
+    float ValPieces5C = 0.05f;
+    float ValPieces10C = 0.1f;
+    float ValPieces20C = 0.2f;
+    float ValPieces50C = 0.5f;
+    int ValPieces1E = 1;
+    int ValPieces2E = 2;
 
+    int NombrePieces1C;
+    int NombrePieces2C;
+    int NombrePieces5C;
+    int NombrePieces10C;
+    int NombrePieces20C;
+    int NombrePieces50C;
+    int NombrePieces1E;
+    int NombrePieces2E;
+
+    float ValTotal;
+    char recommencer = 'O';
+
+    printf("\n--- Calcul de caisse ---\n");
+    while (recommencer == 'O' || recommencer == 'o') {
+        printf("Veuillez saisir le nombre de pieces d'1 centime : ");
+        scanf("%i", &NombrePieces1C);
+
+        printf("Veuillez saisir le nombre de pieces de 2 centimes : ");
+        scanf("%i", &NombrePieces2C);
+
+        printf("Veuillez saisir le nombre de pieces de 5 centimes : ");
+        scanf("%i", &NombrePieces5C);
+
+        printf("Veuillez saisir le nombre de pieces de 10 centimes : ");
+        scanf("%i", &NombrePieces10C);
+
+        printf("Veuillez saisir le nombre de pieces de 20 centimes : ");
+        scanf("%i", &NombrePieces20C);
+
+        printf("Veuillez saisir le nombre de pieces de 50 centimes : ");
+        scanf("%i", &NombrePieces50C);
+
+        printf("Veuillez saisir le nombre de pieces d'1 Euro : ");
+        scanf("%i", &NombrePieces1E);
+
+        printf("Veuillez saisir le nombre de pieces de 2 Euro : ");
+        scanf("%i", &NombrePieces2E);
+
+        ValTotal = NombrePieces1C * ValPieces1C
+            + NombrePieces2C * ValPieces2C
+            + NombrePieces5C * ValPieces5C
+            + NombrePieces10C * ValPieces10C
+            + NombrePieces20C * ValPieces20C
+            + NombrePieces50C * ValPieces50C
+            + NombrePieces1E * ValPieces1E
+            + NombrePieces2E * ValPieces2E;
+
+        printf("Le montant Total en Euro est de : %.2f\n", ValTotal);
+
+        printf("\nVoulez-vous recommencer le calcul avec de nouvelles valeurs ? (O/N) : ");
+        scanf(" %c", &recommencer);
+    }
 }
 
 
