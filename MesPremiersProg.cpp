@@ -23,7 +23,54 @@ DEBUT
 FIN
 */
 
+#include <iostream>
+using namespace std;
+
 int main()
 {
+    int choix = -1;
+
+    do {
+        cout << "\n--- MENU PRINCIPAL ---" << endl;
+        cout << "1. Estimation du cout d'un abonnement telephonique" << endl;
+        cout << "2. Calcul de caisse" << endl;
+        cout << "3. Affichage d'un caractere et de son code ASCII" << endl;
+        cout << "4. Table des codes ASCII" << endl;
+        cout << "5. Taille des variables" << endl;
+        cout << "6. Jeu de devinette" << endl;
+        cout << "7. Triangle d'etoiles" << endl;
+        cout << "0. Quitter" << endl;
+        cout << "Votre choix : ";
+        cin >> choix;
+
+        if (choix == 1) {
+            AboTel();
+        }
+        else if (choix == 2) {
+            CalculCaisse();
+        }
+        else if (choix == 3) {
+            ConvertisseurAscii();
+        }
+        else if (choix == 4) {
+            TableAscii();
+        }
+        else if (choix == 5) {
+            TailleVariables();
+        }
+        else if (choix == 6) {
+            JeuDevinette();
+        }
+        else if (choix == 7) {
+            TriangleEtoiles();
+        }
+        else if (choix == 0) {
+            cout << "Au revoir !" << endl;
+        }
+        else {
+            cout << "Choix invalide." << endl;
+        }
+    } while (choix != 0);
+
     return 0;
 }
