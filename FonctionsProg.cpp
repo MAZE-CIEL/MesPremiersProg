@@ -154,9 +154,14 @@ void TableAscii()
 }
 
 
-void TailleVariables() 
+void TailleVariables()
 {
-
+    cout << "\n--- Taille des variables sur cette machine ---" << endl;
+    cout << "Taille d'un char : " << sizeof(char) << " octet(s)" << endl;
+    cout << "Taille d'un bool : " << sizeof(bool) << " octet(s)" << endl;
+    cout << "Taille d'un int : " << sizeof(int) << " octet(s)" << endl;
+    cout << "Taille d'un float : " << sizeof(float) << " octet(s)" << endl;
+    cout << "Taille d'un double : " << sizeof(double) << " octet(s)" << endl;
 }
 
 
