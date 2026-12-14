@@ -1,29 +1,29 @@
 // Nom du projet : MesPremiersProg
 // Auteur : Mazet-Marie Quentin
-// But : Regrouper les 7 programmes du TP2 dans un menu principal
+// But : Regrouper les 7 programmes du TP2 dans un menu principal avec verification de saisie
 
 /*
 PSEUDOCODE :
 DEBUT
     FAIRE
         Afficher le menu principal (1 a 7 et 0 pour quitter)
-        Lire choix
-        SELON choix
-            CAS 1 : Appeler AboTel()
-            CAS 2 : Appeler CalculCaisse()
-            CAS 3 : Appeler ConvertisseurAscii()
-            CAS 4 : Appeler TableAscii()
-            CAS 5 : Appeler TailleVariables()
-            CAS 6 : Appeler JeuDevinette()
-            CAS 7 : Appeler TriangleEtoiles()
-            CAS 0 : Afficher "Au revoir !"
-            AUTREMENT : Afficher "Choix invalide"
-        FIN SELON
+        Lire et verifier choix entre 0 et 7
+        SI choix == 1 ALORS Appeler AboTel()
+        SINON SI choix == 2 ALORS Appeler CalculCaisse()
+        SINON SI choix == 3 ALORS Appeler ConvertisseurAscii()
+        SINON SI choix == 4 ALORS Appeler TableAscii()
+        SINON SI choix == 5 ALORS Appeler TailleVariables()
+        SINON SI choix == 6 ALORS Appeler JeuDevinette()
+        SINON SI choix == 7 ALORS Appeler TriangleEtoiles()
+        SINON SI choix == 0 ALORS Afficher "Au revoir !"
+        SINON Afficher "Choix invalide."
     TANT QUE choix != 0
 FIN
 */
-#include "FonctionsProg.h"
+
 #include <iostream>
+#include "FonctionsProg.h"
+
 using namespace std;
 
 int main()
@@ -40,8 +40,8 @@ int main()
         cout << "6. Jeu de devinette" << endl;
         cout << "7. Triangle d'etoiles" << endl;
         cout << "0. Quitter" << endl;
-        cout << "Votre choix : ";
-        cin >> choix;
+
+        choix = SaisirEntierValide(0, 7, "Votre choix (0 a 7) : ");
 
         if (choix == 1) {
             AboTel();
@@ -71,6 +71,6 @@ int main()
             cout << "Choix invalide." << endl;
         }
     } while (choix != 0);
-     
+
     return 0;
 }

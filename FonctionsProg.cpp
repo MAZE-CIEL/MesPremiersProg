@@ -213,3 +213,22 @@ void TriangleEtoiles()
         cout << endl;
     }
 }
+
+int SaisirEntierValide(int min, int max, const char* message)
+{
+    int valeur;
+    while (true) {
+        cout << message;
+        cin >> valeur;
+
+        if (cin.fail() || valeur < min || valeur > max) {
+            cout << "Saisie invalide : entrez un nombre entre " << min << " et " << max << "." << endl;
+            cin.clear();
+            cin.ignore(10000, '\n');
+        }
+        else {
+            cin.ignore(10000, '\n');
+            return valeur;
+        }
+    }
+}

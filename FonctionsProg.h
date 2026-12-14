@@ -7,3 +7,4 @@ void TableAscii();
 void TailleVariables();
 void JeuDevinette();
 void TriangleEtoiles();
+int SaisirEntierValide(int min, int max, const char* message);
