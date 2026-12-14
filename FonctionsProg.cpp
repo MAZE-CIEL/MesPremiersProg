@@ -133,9 +133,24 @@ void ConvertisseurAscii()
     }
 }
 
-void TableAscii() 
-{
 
+void TableAscii()
+{
+     printf("\nCaractere | Decimal | Hexadecimal\n");
+     printf("---------------------------------\n");
+
+     for (char c = 32; c <= 127; c++) {
+         if (c == 127) {
+                printf(" DEL | %3d | %02X\n", c, c);
+         }
+         else {
+            printf(" %c | %3d | %02X\n", c, c, c);
+         }
+
+          if (c == 127) {
+             break;
+          }
+     }
 }
 
 
