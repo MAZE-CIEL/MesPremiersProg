@@ -22,7 +22,7 @@ DEBUT
     TANT QUE choix != 0
 FIN
 */
-
+#include "FonctionsProg.h"
 #include <iostream>
 using namespace std;
 
