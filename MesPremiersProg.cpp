@@ -71,6 +71,6 @@ int main()
             cout << "Choix invalide." << endl;
         }
     } while (choix != 0);
-
+     
     return 0;
 }
