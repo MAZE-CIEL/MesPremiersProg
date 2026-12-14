@@ -106,12 +106,32 @@ void CalculCaisse()
     }
 }
 
-
-void ConvertisseurAscii() 
+void ConvertisseurAscii()
 {
+    int choix = 0;
 
+    printf("\n--- MENU DE CONVERSION ---\n");
+    printf("1. Convertir un Caractere en Hexadecimal\n");
+    printf("2. Convertir de l'Hexadecimal en Caractere\n");
+    printf("Votre choix (1 ou 2) : ");
+    cin >> choix;
+
+    if (choix == 1) {
+        char caractere;
+        printf("\nEntrez un caractere : ");
+        cin >> caractere;
+        printf("Resultat : Le caractere '%c' vaut 0x%02X en hexa.\n", caractere, caractere);
+    }
+    else if (choix == 2) {
+        int valeurHexa;
+        printf("\nEntrez la valeur hexa (sans le 0x, ex: 41) : ");
+        cin >> hex >> valeurHexa >> dec;
+        printf("Resultat : L'hexa 0x%02X correspond au caractere '%c'.\n", valeurHexa, valeurHexa);
+    }
+    else {
+        printf("\nChoix invalide.\n");
+    }
 }
-
 
 void TableAscii() 
 {
